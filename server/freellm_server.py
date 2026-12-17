@@ -26,6 +26,7 @@ import re
 import secrets
 import socket
 import socketserver
+import sys
 import threading
 import time
 import urllib.error
@@ -951,7 +952,14 @@ def make_handler(store, router):
         def log_message(self, fmt, *args):
             pass
 
+        def _is_api_path(self):
+            return self._norm_path().startswith("/v1/")
+
         def _send_cors(self):
+            # CORS only for the public API (/v1/*) — never for the dashboard/admin pages,
+            # so a malicious website in the user's browser cannot read admin responses.
+            if not self._is_api_path():
+                return
             self.send_header("Access-Control-Allow-Origin", "*")
             self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
             self.send_header("Access-Control-Allow-Headers", "Authorization, Content-Type, X-API-Key, anthropic-version, anthropic-beta")
@@ -1040,6 +1048,11 @@ def make_handler(store, router):
             return p
 
         def do_OPTIONS(self):
+            if not self._is_api_path():
+                self.send_response(403)
+                self.send_header("Content-Length", "0")
+                self.end_headers()
+                return
             self.send_response(204)
             self._send_cors()
             self.send_header("Content-Length", "0")
@@ -1361,12 +1374,23 @@ def make_handler(store, router):
 
 
 def main():
+    # Safety: never expose an open admin dashboard (all pooled keys!) on a public interface.
+    _loopback = ("127.0.0.1", "localhost", "::1", "")
+    if (
+        not ADMIN_PASSWORD
+        and HOST not in _loopback
+        and os.environ.get("ALLOW_INSECURE_ADMIN", "").strip().lower() not in ("1", "true")
+    ):
+        print("ERROR: Refusing to start — ADMIN_PASSWORD is empty and HOST is not loopback.", file=sys.stderr)
+        print("       The dashboard would expose every provider key to anyone reachable.", file=sys.stderr)
+        print("       Set ADMIN_PASSWORD, bind HOST=127.0.0.1, or set ALLOW_INSECURE_ADMIN=1 to override.", file=sys.stderr)
+        sys.exit(1)
     store = ServerStore(DATA_DIR)
     router = ModelRouter(store)
     httpd = ThreadedHTTPServer((HOST, PORT), make_handler(store, router))
     st = store.build_state()
     print(f"FreeLLM LAN Server v{VERSION} listening on http://{HOST}:{PORT}")
-    print(f"  Dashboard : http://{get_local_ip()}:{PORT}/" + (" (Basic Auth enabled)" if ADMIN_PASSWORD else " (open — set ADMIN_PASSWORD for public VPS!)"))
+    print(f"  Dashboard : http://{get_local_ip()}:{PORT}/" + (" (Basic Auth enabled)" if ADMIN_PASSWORD else " (no password — loopback-only instance)"))
     print(f"  API Base  : {st['baseUrl']}")
     print(f"  API Key   : {mask_key(st['unifiedKey'])} (saved in {store.config_path})")
     print(f"  Models    : {st['readyModelCount']} ready / {st['totalModelCount']} total (catalog v{st['catalogVersion']})")

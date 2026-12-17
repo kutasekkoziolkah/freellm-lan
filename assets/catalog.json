@@ -3,49 +3,6 @@
   "source": "https://github.com/goroncygrzesiek26/freellm-lan",
   "providers": [
     {
-      "id": "aihorde",
-      "name": "AI Horde",
-      "baseUrl": "https://oai.aihorde.net/v1",
-      "keyless": true,
-      "keyUrl": ""
-    },
-    {
-      "id": "airforce",
-      "name": "Api.Airforce",
-      "baseUrl": "https://api.airforce/v1",
-      "keyless": true,
-      "keyUrl": ""
-    },
-    {
-      "id": "kilo",
-      "name": "Kilo Gateway",
-      "baseUrl": "https://api.kilo.ai/api/gateway/v1",
-      "keyless": true,
-      "keyUrl": ""
-    },
-    {
-      "id": "llm7",
-      "name": "LLM7.io",
-      "baseUrl": "https://api.llm7.io/v1",
-      "keyless": true,
-      "defaultKey": "unused",
-      "keyUrl": "https://dash.llm7.io/#/api-keys"
-    },
-    {
-      "id": "ovh",
-      "name": "OVH AI Endpoints",
-      "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
-      "keyless": true,
-      "keyUrl": ""
-    },
-    {
-      "id": "pollinations",
-      "name": "Pollinations",
-      "baseUrl": "https://text.pollinations.ai/openai/v1",
-      "keyless": true,
-      "keyUrl": ""
-    },
-    {
       "id": "aclide",
       "name": "ACLIDE",
       "baseUrl": "https://aclide.com/v1",
@@ -359,42 +316,6 @@
       "supportsVision": false
     },
     {
-      "platform": "airforce",
-      "modelId": "kimi-k2.7-code",
-      "displayName": "Kimi k2.7 code (Airforce)",
-      "intelligenceRank": 22,
-      "speedRank": 14,
-      "sizeLabel": "Free",
-      "contextWindow": 64000,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "DeepSeek-V4.1-Flash-1017",
-      "displayName": "DeepSeek V4.1 Flash 1017 (OVH)",
-      "intelligenceRank": 22,
-      "speedRank": 14,
-      "sizeLabel": "Chat",
-      "contextWindow": 1048576,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "qwen3.6-35b-a3b",
-      "displayName": "Qwen3.6 35b a3b (OVH)",
-      "intelligenceRank": 22,
-      "speedRank": 14,
-      "sizeLabel": "Chat",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
       "platform": "unorouter",
       "modelId": "claude-haiku-5-5:free",
       "displayName": "Claude haiku 5 5 (UnoRouter Free)",
@@ -540,18 +461,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "nemotron-3-ultra-550b-a55b:free",
-      "displayName": "Nemotron 3 ultra 550b a55b (UnoRouter Free)",
-      "intelligenceRank": 22,
-      "speedRank": 14,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "qwen3.8-27b:free",
       "displayName": "Qwen3.8 27b (UnoRouter Free)",
       "intelligenceRank": 22,
@@ -673,12 +582,12 @@
     {
       "platform": "nvidia",
       "modelId": "z-ai/glm-5.3-flash",
-      "displayName": "GLM 5.3 Flash (NV)",
+      "displayName": "Glm 5.3 flash (NVIDIA NIM)",
       "intelligenceRank": 23,
       "speedRank": 10,
       "sizeLabel": "Frontier",
       "contextWindow": 1000000,
-      "quotaLabel": "",
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
       "supportsTools": true,
       "supportsVision": false
     },
@@ -755,40 +664,16 @@
       "supportsVision": true
     },
     {
-      "platform": "airforce",
-      "modelId": "mistral-large-2512",
-      "displayName": "Mistral large 2512 (Airforce)",
-      "intelligenceRank": 32,
-      "speedRank": 10,
-      "sizeLabel": "Free",
-      "contextWindow": 64000,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "mistral-large-latest",
-      "displayName": "Mistral large latest (Airforce)",
-      "intelligenceRank": 32,
-      "speedRank": 10,
-      "sizeLabel": "Free",
-      "contextWindow": 64000,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "gemma-4-26b-a4b",
-      "displayName": "Gemma 4 26b a4b (OVH)",
+      "platform": "nvidia",
+      "modelId": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "displayName": "Nemotron 3.5 super vl 120b a12b (NVIDIA NIM)",
       "intelligenceRank": 32,
       "speedRank": 10,
       "sizeLabel": "Chat",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
+      "contextWindow": 128000,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
       "supportsTools": true,
-      "supportsVision": false
+      "supportsVision": true
     },
     {
       "platform": "unorouter",
@@ -983,18 +868,6 @@
       "supportsVision": false
     },
     {
-      "platform": "llm7",
-      "modelId": "gpt-oss:20b",
-      "displayName": "Gpt oss:20b (LLM7)",
-      "intelligenceRank": 36,
-      "speedRank": 7,
-      "sizeLabel": "20B MoE",
-      "contextWindow": 128000,
-      "quotaLabel": "Keyless free (~1 req/s)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
       "platform": "bazaarlink",
       "modelId": "deepseek/deepseek-v4-flash-0731free:free",
       "displayName": "DeepSeek V4 Flash (BazaarLink free)",
@@ -1103,18 +976,6 @@
       "supportsVision": false
     },
     {
-      "platform": "ovh",
-      "modelId": "Qwen3.8-27B",
-      "displayName": "Qwen3.8 27B (OVH)",
-      "intelligenceRank": 39,
-      "speedRank": 9,
-      "sizeLabel": "Frontier",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
       "platform": "router9",
       "modelId": "z-ai/glm-5.2",
       "displayName": "GLM 5.2 (Router9)",
@@ -1139,6 +1000,18 @@
       "supportsVision": true
     },
     {
+      "platform": "nvidia",
+      "modelId": "thinkingmachines/inkling-2-mini",
+      "displayName": "Inkling 2 mini (NVIDIA NIM)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Chat",
+      "contextWindow": 128000,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
       "platform": "openrouter",
       "modelId": "openrouter/free",
       "displayName": "Free Models Router (OpenRouter Free)",
@@ -1147,66 +1020,6 @@
       "sizeLabel": "Free",
       "contextWindow": 200000,
       "quotaLabel": "Free tier (50 req/day)",
-      "supportsTools": true,
-      "supportsVision": true
-    },
-    {
-      "platform": "ovh",
-      "modelId": "clef-flash",
-      "displayName": "Clef flash (OVH)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Chat",
-      "contextWindow": 16384,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "nemotron3-nano-30b",
-      "displayName": "Nemotron3 nano 30b (OVH)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Chat",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "nemotron3-omni-30b",
-      "displayName": "Nemotron3 omni 30b (OVH)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Chat",
-      "contextWindow": 131072,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": true
-    },
-    {
-      "platform": "ovh",
-      "modelId": "Olala-v1.0-mini-7A1B",
-      "displayName": "Olala v1.0 mini 7A1B (OVH)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Chat",
-      "contextWindow": 32768,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "qwen3-vl-30b-a3b",
-      "displayName": "Qwen3 vl 30b a3b (OVH)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Chat",
-      "contextWindow": 32768,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
       "supportsTools": true,
       "supportsVision": true
     },
@@ -1290,6 +1103,18 @@
       "speedRank": 6,
       "sizeLabel": "Free",
       "contextWindow": 8192,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "mimo-v2.6-flash:free",
+      "displayName": "Mimo v2.6 flash (UnoRouter Free)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Free",
+      "contextWindow": 1000000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -2807,18 +2632,6 @@
       "supportsVision": false
     },
     {
-      "platform": "kilo",
-      "modelId": "nvidia/nemotron-3.5-super-vl:free",
-      "displayName": "NVIDIA: Nemotron 3.5 Super VL (free) (Kilo Free)",
-      "intelligenceRank": 50,
-      "speedRank": 10,
-      "sizeLabel": "120B MoE",
-      "contextWindow": 1000000,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": true
-    },
-    {
       "platform": "kiosapi",
       "modelId": "aisingapore/sea-lion-27b",
       "displayName": "Gemma SEA-LION v4 27B (KiosAPI)",
@@ -2917,49 +2730,37 @@
     {
       "platform": "nvidia",
       "modelId": "minimaxai/minimax-m3.1-flash",
-      "displayName": "MiniMax M3.1 Flash",
+      "displayName": "Minimax m3.1 flash (NVIDIA NIM)",
       "intelligenceRank": 50,
       "speedRank": 10,
       "sizeLabel": "Gateway",
       "contextWindow": 0,
-      "quotaLabel": "",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "nvidia",
-      "modelId": "mistralai/mistral-large-4-1t-a52b",
-      "displayName": "mistralai/mistral-large-4-1t-a52b",
-      "intelligenceRank": 50,
-      "speedRank": 10,
-      "sizeLabel": "—",
-      "contextWindow": 0,
-      "quotaLabel": "",
-      "supportsTools": false,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
       "supportsVision": false
     },
     {
       "platform": "nvidia",
       "modelId": "nvidia/nemotron-3.5-bolt-e4b",
-      "displayName": "Nemotron 3.5 Bolt E4B",
+      "displayName": "Nemotron 3.5 bolt e4b (NVIDIA NIM)",
       "intelligenceRank": 50,
       "speedRank": 10,
       "sizeLabel": "Gateway",
       "contextWindow": 0,
-      "quotaLabel": "",
-      "supportsTools": false,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
       "supportsVision": false
     },
     {
       "platform": "nvidia",
       "modelId": "stepfun-ai/step-5-preview",
-      "displayName": "Step 5 Preview",
+      "displayName": "Step 5 preview (NVIDIA NIM)",
       "intelligenceRank": 50,
       "speedRank": 10,
       "sizeLabel": "Preview",
       "contextWindow": 0,
-      "quotaLabel": "",
-      "supportsTools": false,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
       "supportsVision": false
     },
     {
@@ -2996,18 +2797,6 @@
       "contextWindow": 262144,
       "quotaLabel": "",
       "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "pollinations",
-      "modelId": "openai",
-      "displayName": "Pollinations OpenAI (Keyless)",
-      "intelligenceRank": 50,
-      "speedRank": 5,
-      "sizeLabel": "Keyless",
-      "contextWindow": 128000,
-      "quotaLabel": "Keyless anonymous",
-      "supportsTools": true,
       "supportsVision": false
     },
     {
@@ -3104,66 +2893,6 @@
       "contextWindow": 0,
       "quotaLabel": "",
       "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Gemma-4-E4B-it-Ultra-Uncensored-Heretic",
-      "displayName": "Gemma 4 E4B it Ultra Uncensored Heretic (AI Horde)",
-      "intelligenceRank": 55,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 25600,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Inkling-2-Mini",
-      "displayName": "Inkling 2 Mini (AI Horde)",
-      "intelligenceRank": 55,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 1536,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/L3-Super-Nova-RP-8B",
-      "displayName": "L3 Super Nova RP 8B (AI Horde)",
-      "intelligenceRank": 55,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 8192,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/mini-magnum-12b-v1.1",
-      "displayName": "Mini magnum 12b v1.1 (AI Horde)",
-      "intelligenceRank": 55,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 12288,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "Qwen/Qwen3.8-Flash-Next",
-      "displayName": "Qwen3.8 Flash Next (AI Horde)",
-      "intelligenceRank": 55,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 65536,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
       "supportsVision": false
     },
     {
@@ -3335,18 +3064,6 @@
       "supportsVision": false
     },
     {
-      "platform": "kilo",
-      "modelId": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "displayName": "NVIDIA: Nemotron 3 Ultra (free) (Kilo Free)",
-      "intelligenceRank": 61,
-      "speedRank": 9,
-      "sizeLabel": "Large",
-      "contextWindow": 1000000,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
       "platform": "llmtr",
       "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
       "displayName": "Nemotron 3 Ultra 550B (LLMTR)",
@@ -3361,12 +3078,12 @@
     {
       "platform": "nvidia",
       "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
-      "displayName": "Nemotron-3 Ultra 550B (NV)",
+      "displayName": "Nemotron 3 ultra 550b a55b (NVIDIA NIM)",
       "intelligenceRank": 61,
       "speedRank": 8,
       "sizeLabel": "Large",
       "contextWindow": 1048576,
-      "quotaLabel": "",
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
       "supportsTools": true,
       "supportsVision": false
     },
@@ -3479,270 +3196,6 @@
       "supportsVision": false
     },
     {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Apertus-v1.5-8B",
-      "displayName": "Apertus v1.5 8B (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 8192,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/debug-Gemma-4-E2B-it-ARA-Abliterated.i1",
-      "displayName": "Debug Gemma 4 E2B it ARA Abliterated.i1 (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 16384,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/G4-MeroMero-26B-A4B-it-uncensored-heretic",
-      "displayName": "G4 MeroMero 26B A4B it uncensored heretic (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 131072,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/gemma-4-12B-it",
-      "displayName": "Gemma 4 12B it (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 16384,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/gemma-4-E4B-it",
-      "displayName": "Gemma 4 E4B it (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 32768,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/hamzah0asadullah/Schauspieler-1B",
-      "displayName": "Schauspieler 1B (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 10240,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/L3-8B-Lunaris-v1.i1-IQ4_XS",
-      "displayName": "L3 8B Lunaris v1.i1 IQ4 XS (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 8192,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/L3-8B-Lunaris-v1.i1-Q4_K_M",
-      "displayName": "L3 8B Lunaris v1.i1 Q4 K M (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 4096,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/L3-8B-Stheno-v3.2",
-      "displayName": "L3 8B Stheno v3.2 (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 8192,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/L3-8B-Stheno-v3.2-Q4_K_S",
-      "displayName": "L3 8B Stheno v3.2 Q4 K S (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 4096,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Llama-3-Lumimaid-8B-v0.1",
-      "displayName": "Llama 3 Lumimaid 8B v0.1 (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 8192,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Llama-3.2-1B-Instruct",
-      "displayName": "Llama 3.2 1B Instruct (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 4096,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Llama-3.2-3B-Instruct",
-      "displayName": "Llama 3.2 3B Instruct (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 12288,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Qwen 3.5-4B",
-      "displayName": "Qwen 3.5 4B (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 4096,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Qwen2.5-0.5B-Instruct",
-      "displayName": "Qwen2.5 0.5B Instruct (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 2048,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Qwen2.5-1.5B-Instruct",
-      "displayName": "Qwen2.5 1.5B Instruct (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 2048,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Qwen3-0.6B",
-      "displayName": "Qwen3 0.6B (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 8192,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Qwen3-1.7B",
-      "displayName": "Qwen3 1.7B (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 2048,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Qwen3.5-35B-A3B-heretic-v2",
-      "displayName": "Qwen3.5 35B A3B heretic v2 (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 32768,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "koboldcpp/Qwen_Qwen3-0.6B-IQ4_XS",
-      "displayName": "Qwen Qwen3 0.6B IQ4 XS (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 8192,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "Nanbeige/Nanbeige4.3-3B",
-      "displayName": "Nanbeige4.3 3B (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 8192,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "aihorde",
-      "modelId": "Qwen/Qwen4-35B-A3B",
-      "displayName": "Qwen4 35B A3B (AI Horde)",
-      "intelligenceRank": 65,
-      "speedRank": 25,
-      "sizeLabel": "Community",
-      "contextWindow": 65536,
-      "quotaLabel": "Keyless volunteer crowd",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
       "platform": "electronhub",
       "modelId": "gpt-5.4-nano",
       "displayName": "GPT 5.4 Nano (ElectronHub)",
@@ -3767,99 +3220,87 @@
       "supportsVision": false
     },
     {
-      "platform": "kilo",
-      "modelId": "recursive/flint-v1.1:free",
-      "displayName": "Recursive: Flint 1.1 (free) (Kilo Free)",
+      "platform": "nvidia",
+      "modelId": "bigcode/starcoder2-15b",
+      "displayName": "Starcoder2 15b (NVIDIA NIM)",
       "intelligenceRank": 65,
       "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "kilo",
-      "modelId": "scaledown/toolcall-fast:free",
-      "displayName": "ScaleDown: Toolcall Fast (free) (Kilo Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 100000,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "kilo",
-      "modelId": "scaledown/toolcall:free",
-      "displayName": "ScaleDown: Toolcall (free) (Kilo Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "kilo",
-      "modelId": "z-ai/glm-5.3:free",
-      "displayName": "Z.ai: GLM 5.3 (free) (Kilo Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 1048576,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "kilo",
-      "modelId": "~recursive/flint-latest:free",
-      "displayName": "Recursive: Flint Latest (free) (Kilo Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "kilo",
-      "modelId": "~z-ai/glm-latest:free",
-      "displayName": "Z.ai: GLM Latest (free) (Kilo Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 1048576,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "llm7",
-      "modelId": "gemma4:31b",
-      "displayName": "Gemma4:31b (LLM7)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Turbo",
-      "contextWindow": 256000,
-      "quotaLabel": "Keyless free (~1 req/s)",
-      "supportsTools": true,
-      "supportsVision": true
-    },
-    {
-      "platform": "llm7",
-      "modelId": "mistral-Nemo-Instruct-2407",
-      "displayName": "Mistral Nemo Instruct 2407 (LLM7)",
-      "intelligenceRank": 65,
-      "speedRank": 6,
-      "sizeLabel": "12B",
+      "sizeLabel": "Chat",
       "contextWindow": 128000,
-      "quotaLabel": "Keyless free (~1 req/s)",
-      "supportsTools": false,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "nvidia",
+      "modelId": "google/gemma-3-12b-it",
+      "displayName": "Gemma 3 12b it (NVIDIA NIM)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Chat",
+      "contextWindow": 128000,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "nvidia",
+      "modelId": "google/gemma-3-4b-it",
+      "displayName": "Gemma 3 4b it (NVIDIA NIM)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Chat",
+      "contextWindow": 128000,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "nvidia",
+      "modelId": "moonshotai/kimi-k3.1-pro",
+      "displayName": "Kimi k3.1 pro (NVIDIA NIM)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Chat",
+      "contextWindow": 128000,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "nvidia",
+      "modelId": "nvidia/cosmos-reason2-8b",
+      "displayName": "Cosmos reason2 8b (NVIDIA NIM)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Chat",
+      "contextWindow": 128000,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "nvidia",
+      "modelId": "qwen/qwen4-35b-a3b",
+      "displayName": "Qwen4 35b a3b (NVIDIA NIM)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Chat",
+      "contextWindow": 128000,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "nvidia",
+      "modelId": "thinkingmachines/inkling-2-small",
+      "displayName": "Inkling 2 small (NVIDIA NIM)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Chat",
+      "contextWindow": 128000,
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
+      "supportsTools": true,
       "supportsVision": false
     },
     {
@@ -3943,54 +3384,6 @@
       "sizeLabel": "Free",
       "contextWindow": 1048576,
       "quotaLabel": "Free tier (50 req/day)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "laguna-xs-2.1",
-      "displayName": "Laguna xs 2.1 (OVH)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Chat",
-      "contextWindow": 131072,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "Olala-v1.0-summarise",
-      "displayName": "Olala v1.0 summarise (OVH)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Chat",
-      "contextWindow": 32768,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "Qwen3.6-27B",
-      "displayName": "Qwen3.6 27B (OVH)",
-      "intelligenceRank": 65,
-      "speedRank": 9,
-      "sizeLabel": "Large",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "pollinations",
-      "modelId": "openai-fast",
-      "displayName": "GPT-6 Luna, no reasoning (Azure) (Pollinations)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Keyless",
-      "contextWindow": 128000,
-      "quotaLabel": "Keyless anonymous",
       "supportsTools": true,
       "supportsVision": false
     },
@@ -4691,18 +4084,6 @@
       "supportsVision": false
     },
     {
-      "platform": "ovh",
-      "modelId": "Qwen3.5-397B-A17B",
-      "displayName": "Qwen3.5 397B A17B (OVH)",
-      "intelligenceRank": 71,
-      "speedRank": 9,
-      "sizeLabel": "Large",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
       "platform": "aclide",
       "modelId": "anthropic/claude-haiku-4.5",
       "displayName": "Claude Haiku 4.5 (ACLIDE)",
@@ -4921,12 +4302,12 @@
     {
       "platform": "nvidia",
       "modelId": "poolside/laguna-xs-2.1",
-      "displayName": "Poolside Laguna XS 2.1 (NV)",
+      "displayName": "Laguna xs 2.1 (NVIDIA NIM)",
       "intelligenceRank": 77,
       "speedRank": 8,
       "sizeLabel": "Large",
       "contextWindow": 262144,
-      "quotaLabel": "",
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
       "supportsTools": true,
       "supportsVision": false
     },
@@ -4964,30 +4345,6 @@
       "contextWindow": 0,
       "quotaLabel": "",
       "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "kilo",
-      "modelId": "kilo-auto/free",
-      "displayName": "Auto Free (Kilo Free)",
-      "intelligenceRank": 79,
-      "speedRank": 10,
-      "sizeLabel": "Medium",
-      "contextWindow": 256000,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "Qwen3.5-9B",
-      "displayName": "Qwen3.5 9B (OVH)",
-      "intelligenceRank": 79,
-      "speedRank": 9,
-      "sizeLabel": "Medium",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
       "supportsVision": false
     },
     {
@@ -5099,50 +4456,14 @@
       "supportsVision": true
     },
     {
-      "platform": "kilo",
-      "modelId": "nvidia/nemotron-3.5-lightning:free",
-      "displayName": "NVIDIA: Nemotron 3.5 Lightning (free) (Kilo Free)",
-      "intelligenceRank": 81,
-      "speedRank": 2,
-      "sizeLabel": "Medium",
-      "contextWindow": 1000000,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "kilo",
-      "modelId": "openrouter/free",
-      "displayName": "OpenRouter Free Models Router (Kilo Free)",
-      "intelligenceRank": 81,
-      "speedRank": 10,
-      "sizeLabel": "Medium",
-      "contextWindow": 200000,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "nvidia",
-      "modelId": "nvidia/nemotron-3-super-120b-a12b",
-      "displayName": "Nemotron 3 Super 120B (NV)",
-      "intelligenceRank": 81,
-      "speedRank": 9,
-      "sizeLabel": "Medium",
-      "contextWindow": 262144,
-      "quotaLabel": "",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
       "platform": "nvidia",
       "modelId": "nvidia/nemotron-3.5-lightning-30b-a3b",
-      "displayName": "Nemotron 3.5 Lightning 30B A3B (NV)",
+      "displayName": "Nemotron 3.5 lightning 30b a3b (NVIDIA NIM)",
       "intelligenceRank": 81,
       "speedRank": 4,
       "sizeLabel": "Medium",
       "contextWindow": 1000000,
-      "quotaLabel": "",
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
       "supportsTools": true,
       "supportsVision": false
     },
@@ -5351,18 +4672,6 @@
       "supportsVision": false
     },
     {
-      "platform": "ovh",
-      "modelId": "gpt-oss-120b",
-      "displayName": "Gpt oss 120b (OVH)",
-      "intelligenceRank": 83,
-      "speedRank": 9,
-      "sizeLabel": "Medium",
-      "contextWindow": 131072,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
       "platform": "router9",
       "modelId": "qwen/qwen3-235b-a22b-2507",
       "displayName": "Qwen3 235B A22B Instruct 2507 (Router9)",
@@ -5519,18 +4828,6 @@
       "supportsVision": false
     },
     {
-      "platform": "nvidia",
-      "modelId": "google/diffusiongemma-26b-a4b-it",
-      "displayName": "DiffusionGemma 26B A4B IT (NV)",
-      "intelligenceRank": 88,
-      "speedRank": 6,
-      "sizeLabel": "Medium",
-      "contextWindow": 262144,
-      "quotaLabel": "",
-      "supportsTools": false,
-      "supportsVision": true
-    },
-    {
       "platform": "septor",
       "modelId": "qwen3-next-80b-a3b-instruct-free",
       "displayName": "Qwen3 Next 80B A3B Instruct (Septor Labs)",
@@ -5552,30 +4849,6 @@
       "contextWindow": 0,
       "quotaLabel": "",
       "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "gpt-oss-20b",
-      "displayName": "Gpt oss 20b (Airforce)",
-      "intelligenceRank": 89,
-      "speedRank": 2,
-      "sizeLabel": "Medium",
-      "contextWindow": 131072,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "mistral-code-latest",
-      "displayName": "Mistral code latest (Airforce)",
-      "intelligenceRank": 89,
-      "speedRank": 8,
-      "sizeLabel": "Medium",
-      "contextWindow": 256000,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
       "supportsVision": false
     },
     {
@@ -5663,18 +4936,6 @@
       "supportsVision": false
     },
     {
-      "platform": "kilo",
-      "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "displayName": "NVIDIA: Nemotron 3 Nano Omni (free) (Kilo Free)",
-      "intelligenceRank": 89,
-      "speedRank": 9,
-      "sizeLabel": "Medium",
-      "contextWindow": 256000,
-      "quotaLabel": "Keyless free (200 req/hr/IP)",
-      "supportsTools": true,
-      "supportsVision": true
-    },
-    {
       "platform": "mistral",
       "modelId": "mistral-code-latest",
       "displayName": "Mistral Code",
@@ -5689,26 +4950,14 @@
     {
       "platform": "nvidia",
       "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
-      "displayName": "Nemotron 3 Nano Omni 30B A3B Reasoning (NVIDIA NIM)",
+      "displayName": "Nemotron 3 nano omni 30b a3b reasoning (NVIDIA NIM)",
       "intelligenceRank": 89,
       "speedRank": 9,
       "sizeLabel": "Medium",
       "contextWindow": 262144,
-      "quotaLabel": "",
-      "supportsTools": false,
-      "supportsVision": true
-    },
-    {
-      "platform": "nvidia",
-      "modelId": "openai/gpt-oss-20b",
-      "displayName": "GPT-OSS 20B (NV)",
-      "intelligenceRank": 89,
-      "speedRank": 6,
-      "sizeLabel": "Medium",
-      "contextWindow": 131072,
-      "quotaLabel": "",
+      "quotaLabel": "BYOK — NVIDIA free-tier credits",
       "supportsTools": true,
-      "supportsVision": false
+      "supportsVision": true
     },
     {
       "platform": "openrouter",
@@ -5721,18 +4970,6 @@
       "quotaLabel": "Free tier (50 req/day)",
       "supportsTools": true,
       "supportsVision": true
-    },
-    {
-      "platform": "ovh",
-      "modelId": "gpt-oss-20b",
-      "displayName": "Gpt oss 20b (OVH)",
-      "intelligenceRank": 89,
-      "speedRank": 10,
-      "sizeLabel": "Medium",
-      "contextWindow": 131072,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
     },
     {
       "platform": "requesty",
@@ -5843,42 +5080,6 @@
       "supportsVision": true
     },
     {
-      "platform": "nvidia",
-      "modelId": "nvidia/ising-calibration-1.5-31b",
-      "displayName": "Ising Calibration 1.5 31B (NV)",
-      "intelligenceRank": 91,
-      "speedRank": 7,
-      "sizeLabel": "Medium",
-      "contextWindow": 131072,
-      "quotaLabel": "",
-      "supportsTools": false,
-      "supportsVision": true
-    },
-    {
-      "platform": "ovh",
-      "modelId": "Meta-Llama-3_3-70B-Instruct",
-      "displayName": "Meta Llama 3 3 70B Instruct (OVH)",
-      "intelligenceRank": 91,
-      "speedRank": 9,
-      "sizeLabel": "Medium",
-      "contextWindow": 131072,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "Mistral-Small-3.2-24B-Instruct-2506",
-      "displayName": "Mistral Small 3.2 24B Instruct 2506 (OVH)",
-      "intelligenceRank": 91,
-      "speedRank": 9,
-      "sizeLabel": "Medium",
-      "contextWindow": 131072,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
       "platform": "zhipu",
       "modelId": "glm-4.5-flash",
       "displayName": "GLM-4.5 Flash",
@@ -5913,18 +5114,6 @@
       "quotaLabel": "",
       "supportsTools": true,
       "supportsVision": false
-    },
-    {
-      "platform": "ovh",
-      "modelId": "Qwen2.5-VL-72B-Instruct",
-      "displayName": "Qwen2.5 VL 72B Instruct (OVH)",
-      "intelligenceRank": 92,
-      "speedRank": 9,
-      "sizeLabel": "Small",
-      "contextWindow": 32768,
-      "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-      "supportsTools": true,
-      "supportsVision": true
     },
     {
       "platform": "sealion",
@@ -5999,30 +5188,6 @@
       "supportsVision": false
     },
     {
-      "platform": "airforce",
-      "modelId": "ministral-14b-2512",
-      "displayName": "Ministral 14b 2512 (Airforce)",
-      "intelligenceRank": 95,
-      "speedRank": 8,
-      "sizeLabel": "Small",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "ministral-14b-latest",
-      "displayName": "Ministral 14b latest (Airforce)",
-      "intelligenceRank": 95,
-      "speedRank": 8,
-      "sizeLabel": "Small",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
       "platform": "electronhub",
       "modelId": "llama-3.2-3b",
       "displayName": "Llama 3.2 3B (ElectronHub)",
@@ -6083,18 +5248,6 @@
       "supportsVision": false
     },
     {
-      "platform": "nvidia",
-      "modelId": "meta/llama-3.2-90b-vision-instruct",
-      "displayName": "Llama 3.2 90B Vision (NV)",
-      "intelligenceRank": 95,
-      "speedRank": 6,
-      "sizeLabel": "Small",
-      "contextWindow": 131072,
-      "quotaLabel": "",
-      "supportsTools": true,
-      "supportsVision": true
-    },
-    {
       "platform": "aclide",
       "modelId": "mistralai/ministral-3b",
       "displayName": "Ministral 3 3B (ACLIDE)",
@@ -6128,54 +5281,6 @@
       "contextWindow": 32768,
       "quotaLabel": "",
       "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "ministral-3b-2512",
-      "displayName": "Ministral 3b 2512 (Airforce)",
-      "intelligenceRank": 97,
-      "speedRank": 10,
-      "sizeLabel": "Small",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "ministral-3b-latest",
-      "displayName": "Ministral 3b latest (Airforce)",
-      "intelligenceRank": 97,
-      "speedRank": 10,
-      "sizeLabel": "Small",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "ministral-8b-2512",
-      "displayName": "Ministral 8b 2512 (Airforce)",
-      "intelligenceRank": 97,
-      "speedRank": 9,
-      "sizeLabel": "Small",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "ministral-8b-latest",
-      "displayName": "Ministral 8b latest (Airforce)",
-      "intelligenceRank": 97,
-      "speedRank": 8,
-      "sizeLabel": "Small",
-      "contextWindow": 262144,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
       "supportsVision": false
     },
     {
@@ -6356,78 +5461,6 @@
       "contextWindow": 0,
       "quotaLabel": "",
       "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "codestral-2508",
-      "displayName": "Codestral 2508 (Airforce)",
-      "intelligenceRank": 99,
-      "speedRank": 6,
-      "sizeLabel": "Small",
-      "contextWindow": 256000,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "codestral-latest",
-      "displayName": "Codestral latest (Airforce)",
-      "intelligenceRank": 99,
-      "speedRank": 8,
-      "sizeLabel": "Small",
-      "contextWindow": 32000,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "mistral-tiny-2407",
-      "displayName": "Mistral tiny 2407 (Airforce)",
-      "intelligenceRank": 99,
-      "speedRank": 10,
-      "sizeLabel": "Small",
-      "contextWindow": 64000,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "mistral-tiny-latest",
-      "displayName": "Mistral tiny latest (Airforce)",
-      "intelligenceRank": 99,
-      "speedRank": 10,
-      "sizeLabel": "Small",
-      "contextWindow": 64000,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "open-mistral-nemo",
-      "displayName": "Open mistral nemo (Airforce)",
-      "intelligenceRank": 99,
-      "speedRank": 10,
-      "sizeLabel": "Small",
-      "contextWindow": 64000,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "airforce",
-      "modelId": "open-mistral-nemo-2407",
-      "displayName": "Open mistral nemo 2407 (Airforce)",
-      "intelligenceRank": 99,
-      "speedRank": 10,
-      "sizeLabel": "Small",
-      "contextWindow": 131000,
-      "quotaLabel": "Keyless free (rate-limited)",
-      "supportsTools": true,
       "supportsVision": false
     },
     {
@@ -6645,30 +5678,6 @@
       "quotaLabel": "",
       "supportsTools": true,
       "supportsVision": false
-    },
-    {
-      "platform": "nvidia",
-      "modelId": "nvidia/nemotron-3.5-content-safety",
-      "displayName": "Nemotron 3.5 Content Safety (NV)",
-      "intelligenceRank": 103,
-      "speedRank": 9,
-      "sizeLabel": "Small",
-      "contextWindow": 131072,
-      "quotaLabel": "",
-      "supportsTools": false,
-      "supportsVision": false
-    },
-    {
-      "platform": "nvidia",
-      "modelId": "nvidia/nemotron-parse-2.0",
-      "displayName": "Nemotron Parse 2.0 (NVIDIA NIM)",
-      "intelligenceRank": 103,
-      "speedRank": 10,
-      "sizeLabel": "Small",
-      "contextWindow": 0,
-      "quotaLabel": "",
-      "supportsTools": false,
-      "supportsVision": true
     },
     {
       "platform": "electronhub",

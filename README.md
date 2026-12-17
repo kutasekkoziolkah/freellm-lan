@@ -20,10 +20,10 @@ Provider and model catalog metadata is derived from [tashfeenahmed/freellmapi](h
 - **Multi-Key Pool per provider (Round-Robin + Key Failover):**
   - Add multiple API keys for the same provider (e.g., Google AI Studio, Groq, NVIDIA NIM, OpenRouter, Cerebras, Mistral).
   - Requests rotate round-robin across active keys; if key #1 hits `429`, only that key enters cooldown and the router immediately retries on key #2 of the same provider before failing over.
-- **Keyless & BYOK catalog (self-hosted & auto-updated):**
-  - 47 preconfigured providers & 400+ live chat models (including 6 keyless gateways: OVHcloud, Kilo Gateway, LLM7.io, AI Horde, Airforce, Pollinations).
+- **BYOK catalog (self-hosted & auto-updated):**
+  - 41 preconfigured providers & 450+ live chat models (BYOK only — no anonymous keyless pools).
   - Add custom OpenAI-compatible endpoints (e.g., local Ollama).
-  - Self-hosted catalog updated daily via GitHub Actions (`scripts/update_catalog.py`) by probing public `/v1/models` endpoints directly — one-tap OTA sync in the app with zero external dependencies.
+  - Self-hosted catalog updated daily via GitHub Actions (`scripts/update_catalog.py`) by probing public `/v1/models` endpoints directly (incl. NVIDIA NIM) — one-tap OTA sync in the app with zero external dependencies.
 - **Bilingual UI (PL / EN) & Remote VPS Manager:**
   - Automatic system language detection plus instant `PL / EN` toggle in the dashboard.
   - Built-in **Local / Remote VPS** switcher in the Android app so you can manage your cloud VPS (`https://...` + `ADMIN_PASSWORD`) directly from your phone without a browser.

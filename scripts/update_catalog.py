@@ -5,7 +5,7 @@ Zero external dependencies (Python 3 stdlib only).
 
 Sources (in priority order):
 1. catalog/providers.json         -> Authoritative provider definitions (baseUrl, keyless, defaultKey, keyUrl)
-2. Direct live /v1/models probes  -> Real-time discovery for public/keyless providers (kilo, ovh, llm7, aihorde, airforce, pollinations, openrouter)
+2. Direct live /v1/models probes  -> Real-time discovery for providers with public model lists (nvidia, openrouter, xkiro, unorouter)
 3. Existing assets/catalog.json   -> Preserves BYOK models & rank metadata offline
 4. Optional MIT upstream metadata -> Soft-fail enrichment for BYOK models & benchmark ranks
 """
@@ -64,183 +64,6 @@ def infer_rank(model_id, existing_meta):
     if any(k in low for k in ("32b", "30b", "27b", "24b", "20b", "flash", "mini", "lightning", "auto/free", "openrouter/free")):
         return 42, 6
     return 65, 12
-
-
-def discover_kilo(meta_map):
-    raw = fetch_json("https://api.kilo.ai/api/gateway/v1/models")
-    out = []
-    for m in raw.get("data", []):
-        mid = m.get("id", "")
-        if not mid or not (":free" in mid or "/free" in mid):
-            continue
-        if not is_chat_model(mid, m.get("name", "")):
-            continue
-        ex = meta_map.get(("kilo", mid))
-        ir, sr = infer_rank(mid, ex)
-        ctx = m.get("context_length") or (m.get("top_provider") or {}).get("context_length") or (ex.get("contextWindow", 128000) if ex else 128000)
-        out.append({
-            "platform": "kilo",
-            "modelId": mid,
-            "displayName": clean_display_name(mid, m.get("name"), "Kilo Free"),
-            "intelligenceRank": ir,
-            "speedRank": sr,
-            "sizeLabel": ex.get("sizeLabel", "Free") if ex else "Free",
-            "contextWindow": int(ctx) if ctx else 128000,
-            "quotaLabel": "Keyless free (200 req/hr/IP)",
-            "supportsTools": True,
-            "supportsVision": "vl" in mid.lower() or "vision" in mid.lower() or "omni" in mid.lower(),
-        })
-    return out
-
-
-def discover_ovh(meta_map):
-    raw = fetch_json("https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models")
-    out = []
-    for m in raw.get("data", []):
-        mid = m.get("id", "")
-        if not mid or not is_chat_model(mid):
-            continue
-        ex = meta_map.get(("ovh", mid))
-        ir, sr = infer_rank(mid, ex)
-        ctx = m.get("context_length") or (ex.get("contextWindow", 128000) if ex else 128000)
-        out.append({
-            "platform": "ovh",
-            "modelId": mid,
-            "displayName": clean_display_name(mid, None, "OVH"),
-            "intelligenceRank": ir,
-            "speedRank": sr,
-            "sizeLabel": ex.get("sizeLabel", "Chat") if ex else "Chat",
-            "contextWindow": int(ctx) if ctx else 128000,
-            "quotaLabel": "Keyless anonymous (2 req/min/IP)",
-            "supportsTools": True,
-            "supportsVision": "vl" in mid.lower() or "vision" in mid.lower() or "omni" in mid.lower(),
-        })
-    return out
-
-
-def discover_llm7(meta_map):
-    raw = fetch_json("https://api.llm7.io/v1/models")
-    out = []
-    for m in raw.get("data", []):
-        mid = m.get("id", "")
-        if not mid or m.get("usage_based_only", True) or m.get("tier") != "turbo":
-            continue
-        if not is_chat_model(mid):
-            continue
-        ex = meta_map.get(("llm7", mid))
-        ir, sr = infer_rank(mid, ex)
-        ctx = (m.get("context_window") or {}).get("tokens") or (ex.get("contextWindow", 32000) if ex else 32000)
-        out.append({
-            "platform": "llm7",
-            "modelId": mid,
-            "displayName": clean_display_name(mid, None, "LLM7"),
-            "intelligenceRank": ir,
-            "speedRank": sr,
-            "sizeLabel": ex.get("sizeLabel", "Turbo") if ex else "Turbo",
-            "contextWindow": int(ctx) if ctx else 32000,
-            "quotaLabel": "Keyless free (~1 req/s)",
-            "supportsTools": bool(m.get("tools_calling", True)),
-            "supportsVision": bool((m.get("capabilities") or {}).get("vision", False)),
-        })
-    return out
-
-
-def discover_aihorde(meta_map):
-    raw = fetch_json("https://oai.aihorde.net/v1/models")
-    out = []
-    for m in raw.get("data", []):
-        mid = m.get("id", "")
-        if not mid or not is_chat_model(mid):
-            continue
-        ex = meta_map.get(("aihorde", mid))
-        ir, sr = infer_rank(mid, ex)
-        ctx = m.get("context_length") or (ex.get("contextWindow", 8192) if ex else 8192)
-        out.append({
-            "platform": "aihorde",
-            "modelId": mid,
-            "displayName": clean_display_name(mid, None, "AI Horde"),
-            "intelligenceRank": max(ir, 55),
-            "speedRank": max(sr, 25),
-            "sizeLabel": ex.get("sizeLabel", "Community") if ex else "Community",
-            "contextWindow": int(ctx) if ctx else 8192,
-            "quotaLabel": "Keyless volunteer crowd",
-            "supportsTools": False,
-            "supportsVision": False,
-        })
-    return out
-
-
-def discover_airforce(meta_map):
-    raw = fetch_json("https://api.airforce/v1/models")
-    out = []
-    for m in raw.get("data", []):
-        mid = m.get("id", "")
-        if not mid or not m.get("supports_chat") or m.get("supports_images") or m.get("tier") != "free":
-            continue
-        if not is_chat_model(mid):
-            continue
-        ex = meta_map.get(("airforce", mid))
-        ir, sr = infer_rank(mid, ex)
-        ctx = m.get("context_length") or (ex.get("contextWindow", 64000) if ex else 64000)
-        out.append({
-            "platform": "airforce",
-            "modelId": mid,
-            "displayName": clean_display_name(mid, None, "Airforce"),
-            "intelligenceRank": ir,
-            "speedRank": sr,
-            "sizeLabel": ex.get("sizeLabel", "Free") if ex else "Free",
-            "contextWindow": int(ctx) if ctx else 64000,
-            "quotaLabel": "Keyless free (rate-limited)",
-            "supportsTools": True,
-            "supportsVision": False,
-        })
-    return out
-
-
-def discover_pollinations(meta_map):
-    raw = fetch_json("https://text.pollinations.ai/models")
-    items = raw if isinstance(raw, list) else raw.get("data", [])
-    out = []
-    seen = set()
-    for m in items:
-        mid = m.get("name") or m.get("id") or ""
-        if not mid or mid in seen:
-            continue
-        tier = (m.get("tier") or "").lower()
-        if tier and tier not in ("anonymous", "free"):
-            continue
-        if not is_chat_model(mid, m.get("description", "")):
-            continue
-        seen.add(mid)
-        ex = meta_map.get(("pollinations", mid))
-        ir, sr = infer_rank(mid, ex)
-        out.append({
-            "platform": "pollinations",
-            "modelId": mid,
-            "displayName": clean_display_name(mid, m.get("description"), "Pollinations"),
-            "intelligenceRank": ir,
-            "speedRank": sr,
-            "sizeLabel": "Keyless",
-            "contextWindow": 128000,
-            "quotaLabel": "Keyless anonymous",
-            "supportsTools": True,
-            "supportsVision": "image" in (m.get("input_modalities") or []),
-        })
-    # Ensure reliable openai alias is present if anonymous list is small
-    if "openai" not in seen:
-        out.append({
-            "platform": "pollinations",
-            "modelId": "openai",
-            "displayName": "Pollinations OpenAI (Keyless)",
-            "intelligenceRank": 50,
-            "speedRank": 5,
-            "sizeLabel": "Keyless",
-            "contextWindow": 128000,
-            "quotaLabel": "Keyless anonymous",
-            "supportsTools": True,
-            "supportsVision": False,
-        })
-    return out
 
 
 def discover_openrouter(meta_map):
@@ -327,13 +150,48 @@ def discover_unorouter(meta_map):
     return out
 
 
+NVIDIA_NON_CHAT_RE = re.compile(
+    r"(embed|retriever|nvclip|clip|guard|detector|ising|decider|decision|gliner|pii|safety|translate|topic-control)",
+    re.IGNORECASE,
+)
+
+
+def safe_int(v, default):
+    try:
+        return int(v)
+    except (TypeError, ValueError):
+        return default
+
+
+def discover_nvidia(meta_map):
+    raw = fetch_json("https://integrate.api.nvidia.com/v1/models")
+    out = []
+    for m in raw.get("data", []):
+        mid = m.get("id", "")
+        if not mid or not is_chat_model(mid, m.get("name", "")):
+            continue
+        if NVIDIA_NON_CHAT_RE.search(mid):
+            continue
+        ex = meta_map.get(("nvidia", mid))
+        ir, sr = infer_rank(mid, ex)
+        low = mid.lower()
+        out.append({
+            "platform": "nvidia",
+            "modelId": mid,
+            "displayName": clean_display_name(mid, m.get("name"), "NVIDIA NIM"),
+            "intelligenceRank": ir,
+            "speedRank": sr,
+            "sizeLabel": ex.get("sizeLabel", "Chat") if ex else "Chat",
+            "contextWindow": safe_int(m.get("context_length") or (ex.get("contextWindow") if ex else None), 128000),
+            "quotaLabel": "BYOK — NVIDIA free-tier credits",
+            "supportsTools": True,
+            "supportsVision": any(k in low for k in ("vl", "vision", "omni")),
+        })
+    return out
+
+
 LIVE_DISCOVERERS = {
-    "kilo": discover_kilo,
-    "ovh": discover_ovh,
-    "llm7": discover_llm7,
-    "aihorde": discover_aihorde,
-    "airforce": discover_airforce,
-    "pollinations": discover_pollinations,
+    "nvidia": discover_nvidia,
     "openrouter": discover_openrouter,
     "xkiro": discover_xkiro,
     "unorouter": discover_unorouter,

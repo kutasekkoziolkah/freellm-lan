@@ -1,49 +1,6 @@
 {
   "providers": [
     {
-      "id": "aihorde",
-      "name": "AI Horde",
-      "baseUrl": "https://oai.aihorde.net/v1",
-      "keyless": true,
-      "keyUrl": ""
-    },
-    {
-      "id": "airforce",
-      "name": "Api.Airforce",
-      "baseUrl": "https://api.airforce/v1",
-      "keyless": true,
-      "keyUrl": ""
-    },
-    {
-      "id": "kilo",
-      "name": "Kilo Gateway",
-      "baseUrl": "https://api.kilo.ai/api/gateway/v1",
-      "keyless": true,
-      "keyUrl": ""
-    },
-    {
-      "id": "llm7",
-      "name": "LLM7.io",
-      "baseUrl": "https://api.llm7.io/v1",
-      "keyless": true,
-      "defaultKey": "unused",
-      "keyUrl": "https://dash.llm7.io/#/api-keys"
-    },
-    {
-      "id": "ovh",
-      "name": "OVH AI Endpoints",
-      "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
-      "keyless": true,
-      "keyUrl": ""
-    },
-    {
-      "id": "pollinations",
-      "name": "Pollinations",
-      "baseUrl": "https://text.pollinations.ai/openai/v1",
-      "keyless": true,
-      "keyUrl": ""
-    },
-    {
       "id": "aclide",
       "name": "ACLIDE",
       "baseUrl": "https://aclide.com/v1",

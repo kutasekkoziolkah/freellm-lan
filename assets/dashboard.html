@@ -279,6 +279,8 @@ const I18N = {
     portLabel: 'Port LAN',
     authTitle: 'Autoryzacja Bearer / X-API-Key',
     authSub: 'Wymagaj klucza LAN na /v1/*',
+    adminKeyPrompt: 'Panel admina wymaga klucza. Wpisz unified key z aplikacji FreeLLM LAN:',
+    adminKeyInvalid: 'Nieprawidłowy klucz administratora',
     batTitle: 'Battery Guard (≤10%)',
     batSub: 'Zatrzymaj serwer przy niskiej baterii',
     screenTitle: 'Nie wygaszaj ekranu',
@@ -379,6 +381,8 @@ const I18N = {
     portLabel: 'LAN Port',
     authTitle: 'Bearer / X-API-Key Auth',
     authSub: 'Require LAN key on /v1/*',
+    adminKeyPrompt: 'Admin panel requires a key. Enter the unified key from the FreeLLM LAN app:',
+    adminKeyInvalid: 'Invalid admin key',
     batTitle: 'Battery Guard (≤10%)',
     batSub: 'Stop server on low battery',
     screenTitle: 'Keep screen on',
@@ -602,6 +606,29 @@ function saveVpsConfig(){
   refreshState();
 }
 
+function adminKey(){ try { return localStorage.getItem('fl_admin_key') || ''; } catch(e){ return ''; } }
+function askAdminKey(){
+  const k = (prompt(t('adminKeyPrompt')) || '').trim();
+  if (k) { try { localStorage.setItem('fl_admin_key', k); } catch(e){} }
+  return k;
+}
+// All /admin/* calls carry the unified key (X-API-Key) and re-prompt once on 401.
+async function adminFetch(path, opts){
+  opts = opts || {};
+  const hdr = Object.assign({}, opts.headers || {});
+  const k = adminKey();
+  if (k) hdr['X-API-Key'] = k;
+  let r = await fetch(path, Object.assign({}, opts, {headers: hdr}));
+  if (r.status === 401) {
+    const k2 = askAdminKey();
+    if (!k2) throw new Error('Unauthorized');
+    const hdr2 = Object.assign({}, opts.headers || {}, {'X-API-Key': k2});
+    r = await fetch(path, Object.assign({}, opts, {headers: hdr2}));
+    if (r.status === 401) throw new Error(t('adminKeyInvalid'));
+  }
+  return r;
+}
+
 async function apiGet(path){
   if (isNative && activeTarget === 'remote') {
     const raw = window.AndroidBridge.remoteRequest(vpsUrl, vpsPass, 'GET', path, '');
@@ -609,7 +636,7 @@ async function apiGet(path){
     if (obj && obj._remoteError) throw new Error(obj._remoteError);
     return obj;
   }
-  const r = await fetch(path);
+  const r = await adminFetch(path);
   return await r.json();
 }
 async function apiPost(path, obj){
@@ -619,7 +646,7 @@ async function apiPost(path, obj){
     if (parsed && parsed._remoteError) throw new Error(parsed._remoteError);
     return parsed;
   }
-  const r = await fetch(path, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(obj||{})});
+  const r = await adminFetch(path, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(obj||{})});
   return await r.json();
 }
 
@@ -682,7 +709,7 @@ async function exportKeys(andCopy){
     } else if (isNative && activeTarget === 'remote') {
       txt = window.AndroidBridge.remoteRequest(vpsUrl, vpsPass, 'GET', '/admin/export-keys', '');
     } else {
-      const r = await fetch('/admin/export-keys');
+      const r = await adminFetch('/admin/export-keys');
       txt = await r.text();
     }
     const box = document.getElementById('keysIoBox');

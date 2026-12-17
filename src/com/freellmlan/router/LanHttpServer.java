@@ -140,12 +140,22 @@ public class LanHttpServer {
             }
 
             if ("GET".equals(method) && "/connect".equals(path)) {
+                // /connect renders the unified API key — require auth so LAN strangers can't read it.
+                if (!isAuthorized(headers)) {
+                    sendJson(out, 401, "{\"error\":\"Unauthorized. Open this page with X-API-Key or Authorization: Bearer set to the unified key shown in the FreeLLM LAN app.\"}");
+                    return;
+                }
                 sendHtml(out, 200, buildConnectHtml());
                 return;
             }
 
-            // Admin dashboard API (for LAN browser management)
+            // Admin dashboard API (for LAN browser management) — always requires the unified key,
+            // regardless of the /v1 auth toggle, because these endpoints expose all provider keys.
             if (path.startsWith("/admin/")) {
+                if (!isAuthorized(headers)) {
+                    sendJson(out, 401, "{\"error\":\"Unauthorized. Admin API requires the unified key (X-API-Key or Authorization: Bearer header).\"}");
+                    return;
+                }
                 handleAdmin(method, path, bodyStr, out);
                 return;
             }
