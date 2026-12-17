@@ -6,7 +6,7 @@ Provider and model catalog metadata is derived from [tashfeenahmed/freellmapi](h
 
 ## Features
 
-- **OpenAI & Anthropic API endpoints** on your local Wi-Fi (`0.0.0.0:8787`):
+- **OpenAI & Anthropic API endpoints** on your local Wi-Fi (`0.0.0.0:11434`):
   - `POST /v1/chat/completions` (non-streaming & SSE `text/event-stream`)
   - `POST /v1/responses` (OpenAI Responses API for Codex CLI & modern OpenAI SDKs — non-streaming, SSE, & tool calls)
   - `POST /v1/messages` (Anthropic Messages API for Claude Code — live OpenAI↔Anthropic translation, SSE, & full `tool_use` / `tool_result` support)
@@ -55,11 +55,11 @@ docker compose up -d
 
 ### Option 2: Plain Python 3 (Ubuntu / Debian / Alpine)
 ```bash
-ADMIN_PASSWORD="your-dashboard-password" PORT=8787 python3 server/freellm_server.py
+ADMIN_PASSWORD="your-dashboard-password" PORT=11434 python3 server/freellm_server.py
 ```
 
-- Dashboard: `http://<your-vps-ip>:8787/` (import your Android app's JSON key export in **Keys → Import**!)
-- OpenAI / Codex / Claude Code base URL: `http://<your-vps-ip>:8787/v1`
+- Dashboard: `http://<your-vps-ip>:11434/` (import your Android app's JSON key export in **Keys → Import**!)
+- OpenAI / Codex / Claude Code base URL: `http://<your-vps-ip>:11434/v1`
 
 ## License
 

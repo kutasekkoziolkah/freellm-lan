@@ -4,9 +4,9 @@ services:
     container_name: freellm-lan
     restart: unless-stopped
     ports:
-      - "8787:8787"
+      - "11434:11434"
     environment:
-      - PORT=8787
+      - PORT=11434
       - DATA_DIR=/data
       # Set a strong password to protect the web dashboard on a public VPS:
       # - ADMIN_PASSWORD=change-me-strong-password

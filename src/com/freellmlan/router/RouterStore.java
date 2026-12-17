@@ -130,9 +130,9 @@ public class RouterStore {
     }
 
     public String getUnifiedKey() { return prefs.getString("unified_api_key", ""); }
-    public int getPort() { return prefs.getInt("server_port", 8787); }
+    public int getPort() { return prefs.getInt("server_port", 11434); }
     public void setPort(int port) {
-        if (port < 1024 || port > 65535) port = 8787;
+        if (port < 1024 || port > 65535) port = 11434;
         prefs.edit().putInt("server_port", port).apply();
     }
 
