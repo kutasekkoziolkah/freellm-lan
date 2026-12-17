@@ -47,7 +47,7 @@ Run the exact same router, catalog, multi-key pool, and web dashboard 24/7 on an
 
 ### Option 1: Docker Compose
 ```bash
-git clone https://github.com/goroncygrzesiek26/freellm-lan.git
+git clone https://github.com/kutasekkoziolkah/freellm-lan.git
 cd freellm-lan
 # Optional: set ADMIN_PASSWORD in docker-compose.yml before exposing publicly
 docker compose up -d

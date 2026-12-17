@@ -41,7 +41,7 @@ ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "").strip()
 PUBLIC_URL = os.environ.get("PUBLIC_URL", "").strip().rstrip("/")
 CATALOG_FEED_URL = os.environ.get(
     "CATALOG_FEED_URL",
-    "https://raw.githubusercontent.com/goroncygrzesiek26/freellm-lan/main/assets/catalog.json",
+    "https://raw.githubusercontent.com/kutasekkoziolkah/freellm-lan/main/assets/catalog.json",
 )
 VERSION = "1.3.0-server"
 

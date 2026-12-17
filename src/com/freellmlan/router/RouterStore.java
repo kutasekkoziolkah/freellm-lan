@@ -460,7 +460,7 @@ public class RouterStore {
     }
 
     public static final String CATALOG_FEED_URL =
-            "https://raw.githubusercontent.com/goroncygrzesiek26/freellm-lan/main/assets/catalog.json";
+            "https://raw.githubusercontent.com/kutasekkoziolkah/freellm-lan/main/assets/catalog.json";
 
     public String syncCatalogFromFeed() throws Exception {
         // Fetch our own self-hosted catalog (providers + models) directly from GitHub

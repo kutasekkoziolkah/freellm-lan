@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROVIDERS_PATH = os.path.join(ROOT, "catalog", "providers.json")
 CATALOG_PATH = os.path.join(ROOT, "assets", "catalog.json")
 UPSTREAM_FEED_URL = "https://api.freellmapi.co/v1/latest"
-UA = "FreeLLMLAN-CatalogBot/1.1 (+https://github.com/goroncygrzesiek26/freellm-lan)"
+UA = "FreeLLMLAN-CatalogBot/1.1 (+https://github.com/kutasekkoziolkah/freellm-lan)"
 
 NON_CHAT_RE = re.compile(
     r"(whisper|tts|embed|rerank|bge-|flux|sdxl|dall-e|sana|kontext|translate|"
@@ -282,7 +282,7 @@ def main():
 
     out = {
         "version": version,
-        "source": "https://github.com/goroncygrzesiek26/freellm-lan",
+        "source": "https://github.com/kutasekkoziolkah/freellm-lan",
         "providers": providers,
         "models": final_models,
     }
