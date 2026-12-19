@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.18",
+  "version": "2026.12.19",
   "source": "https://github.com/kutasekkoziolkah/freellm-lan",
   "providers": [
     {
@@ -341,6 +341,18 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "deepseek-v4-flash:free",
+      "displayName": "Deepseek v4 flash (UnoRouter Free)",
+      "intelligenceRank": 22,
+      "speedRank": 14,
+      "sizeLabel": "Free",
+      "contextWindow": 1000000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "deepseek-v4.1-flash:free",
       "displayName": "Deepseek v4.1 flash (UnoRouter Free)",
       "intelligenceRank": 22,
@@ -395,6 +407,18 @@
       "speedRank": 14,
       "sizeLabel": "Free",
       "contextWindow": 20000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "gpt-5.6-luna:free",
+      "displayName": "Gpt 5.6 luna (UnoRouter Free)",
+      "intelligenceRank": 22,
+      "speedRank": 14,
+      "sizeLabel": "Free",
+      "contextWindow": 1050000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -844,6 +868,18 @@
       "supportsVision": false
     },
     {
+      "platform": "unorouter",
+      "modelId": "sapphira-l3.3-70b-0.1:free",
+      "displayName": "Sapphira l3.3 70b 0.1 (UnoRouter Free)",
+      "intelligenceRank": 32,
+      "speedRank": 10,
+      "sizeLabel": "Free",
+      "contextWindow": 131072,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
       "platform": "electronhub",
       "modelId": "gpt-5.6-luna",
       "displayName": "GPT-5.6 Luna (ElectronHub)",
@@ -1049,18 +1085,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "agnes-3.0-flash:free",
-      "displayName": "Agnes 3.0 flash (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "gemini-2.5-flash:free",
       "displayName": "Gemini 2.5 flash (UnoRouter Free)",
       "intelligenceRank": 42,
@@ -1109,18 +1133,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "gpt-4o-mini:free",
-      "displayName": "Gpt 4o mini (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 128000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "gpt-oss-20b:free",
       "displayName": "Gpt oss 20b (UnoRouter Free)",
       "intelligenceRank": 42,
@@ -1145,24 +1157,24 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "manta-flash-1.0:free",
-      "displayName": "Manta flash 1.0 (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 16384,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "manta-mini-1.0:free",
       "displayName": "Manta mini 1.0 (UnoRouter Free)",
       "intelligenceRank": 42,
       "speedRank": 6,
       "sizeLabel": "Free",
       "contextWindow": 8192,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "mimo-v2.6-flash:free",
+      "displayName": "Mimo v2.6 flash (UnoRouter Free)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Free",
+      "contextWindow": 1000000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -1181,24 +1193,12 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "minimax-m3.1-flash:free",
-      "displayName": "Minimax m3.1 flash (UnoRouter Free)",
+      "modelId": "minimax-m2.7:free",
+      "displayName": "Minimax m2.7 (UnoRouter Free)",
       "intelligenceRank": 42,
       "speedRank": 6,
       "sizeLabel": "Free",
-      "contextWindow": 1000000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "minimax-m3:free",
-      "displayName": "Minimax m3 (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
+      "contextWindow": 204800,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -3377,6 +3377,18 @@
     },
     {
       "platform": "openrouter",
+      "modelId": "prime-intellect/intellect-4:free",
+      "displayName": "Prime Intellect: INTELLECT-4 (free) (OpenRouter Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 1048576,
+      "quotaLabel": "Free tier (50 req/day)",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "openrouter",
       "modelId": "recursive/flint-v1.1:free",
       "displayName": "Recursive: Flint 1.1 (free) (OpenRouter Free)",
       "intelligenceRank": 65,
@@ -3689,18 +3701,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "mistral-small-3.2:free",
-      "displayName": "Mistral small 3.2 (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 128000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "mistral-small:free",
       "displayName": "Mistral small (UnoRouter Free)",
       "intelligenceRank": 65,
@@ -3758,18 +3758,6 @@
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": true
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "step-5-preview:free",
-      "displayName": "Step 5 preview (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
     },
     {
       "platform": "unorouter",
@@ -5813,12 +5801,60 @@
     },
     {
       "platform": "electronhub",
+      "modelId": "gemma-4-31b-equinox",
+      "displayName": "HuggingFace: Gemma-4-31B-Equinox (ElectronHub)",
+      "intelligenceRank": 220,
+      "speedRank": 20,
+      "sizeLabel": "Gateway",
+      "contextWindow": 262000,
+      "quotaLabel": "",
+      "supportsTools": false,
+      "supportsVision": false
+    },
+    {
+      "platform": "electronhub",
+      "modelId": "gemma-4-31b-fable-5-agent-distill",
+      "displayName": "HuggingFace: Gemma-4-31B-Fable-5-Agent-Distill (ElectronHub)",
+      "intelligenceRank": 220,
+      "speedRank": 20,
+      "sizeLabel": "Gateway",
+      "contextWindow": 262000,
+      "quotaLabel": "",
+      "supportsTools": false,
+      "supportsVision": false
+    },
+    {
+      "platform": "electronhub",
+      "modelId": "minimax-m2",
+      "displayName": "MiniMax: MiniMax M2 (ElectronHub)",
+      "intelligenceRank": 220,
+      "speedRank": 20,
+      "sizeLabel": "Gateway",
+      "contextWindow": 200000,
+      "quotaLabel": "",
+      "supportsTools": false,
+      "supportsVision": false
+    },
+    {
+      "platform": "electronhub",
       "modelId": "qwen-image-2512",
       "displayName": "Qwen Image 2512 (ElectronHub)",
       "intelligenceRank": 220,
       "speedRank": 220,
       "sizeLabel": "Image",
       "contextWindow": 0,
+      "quotaLabel": "",
+      "supportsTools": false,
+      "supportsVision": false
+    },
+    {
+      "platform": "electronhub",
+      "modelId": "qwen3.8-27b-kiwen1.1",
+      "displayName": "HuggingFace: Qwen3.8-27B-Kiwen1.1 (ElectronHub)",
+      "intelligenceRank": 220,
+      "speedRank": 20,
+      "sizeLabel": "Gateway",
+      "contextWindow": 262000,
       "quotaLabel": "",
       "supportsTools": false,
       "supportsVision": false
