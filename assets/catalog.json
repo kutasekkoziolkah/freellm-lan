@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.21",
+  "version": "2026.12.22",
   "source": "https://github.com/kutasekkoziolkah/freellm-lan",
   "providers": [
     {
@@ -413,12 +413,12 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "intern-s2-preview-397b:free",
-      "displayName": "Intern s2 preview 397b (UnoRouter Free)",
+      "modelId": "nemotron-3-ultra-550b-a55b:free",
+      "displayName": "Nemotron 3 ultra 550b a55b (UnoRouter Free)",
       "intelligenceRank": 22,
       "speedRank": 14,
       "sizeLabel": "Free",
-      "contextWindow": 262144,
+      "contextWindow": 1000000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -427,18 +427,6 @@
       "platform": "unorouter",
       "modelId": "qwen3.8-27b:free",
       "displayName": "Qwen3.8 27b (UnoRouter Free)",
-      "intelligenceRank": 22,
-      "speedRank": 14,
-      "sizeLabel": "Free",
-      "contextWindow": 262100,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "qwen3.8-flash-next:free",
-      "displayName": "Qwen3.8 flash next (UnoRouter Free)",
       "intelligenceRank": 22,
       "speedRank": 14,
       "sizeLabel": "Free",
@@ -719,18 +707,6 @@
       "speedRank": 10,
       "sizeLabel": "Free",
       "contextWindow": 262144,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "gemma-4-31b:free",
-      "displayName": "Gemma 4 31b (UnoRouter Free)",
-      "intelligenceRank": 32,
-      "speedRank": 10,
-      "sizeLabel": "Free",
-      "contextWindow": 131072,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -1049,36 +1025,12 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "intern-s1-mini:free",
-      "displayName": "Intern s1 mini (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 65536,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "manta-mini-1.0:free",
       "displayName": "Manta mini 1.0 (UnoRouter Free)",
       "intelligenceRank": 42,
       "speedRank": 6,
       "sizeLabel": "Free",
       "contextWindow": 8192,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "mimo-v2.6-flash:free",
-      "displayName": "Mimo v2.6 flash (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -3353,18 +3305,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "allam-2-7b:free",
-      "displayName": "Allam 2 7b (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 4096,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "aura-1:free",
       "displayName": "Aura 1 (UnoRouter Free)",
       "intelligenceRank": 65,
@@ -3437,18 +3377,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "hy3:free",
-      "displayName": "Hy3 (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 256000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "index-homura-2b:free",
       "displayName": "Index homura 2b (UnoRouter Free)",
       "intelligenceRank": 65,
@@ -3497,54 +3425,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "intern-s1-pro:free",
-      "displayName": "Intern s1 pro (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 262144,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "intern-s1:free",
-      "displayName": "Intern s1 (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 65536,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "intern-s2-preview-35b:free",
-      "displayName": "Intern s2 preview 35b (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 262144,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "intern-s2:free",
-      "displayName": "Intern s2 (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 262144,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "k2-horizon:free",
       "displayName": "K2 horizon (UnoRouter Free)",
       "intelligenceRank": 65,
@@ -3569,36 +3449,12 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "llama-4-scout:free",
-      "displayName": "Llama 4 scout (UnoRouter Free)",
+      "modelId": "mistral-small-4-119b-2603:free",
+      "displayName": "Mistral small 4 119b 2603 (UnoRouter Free)",
       "intelligenceRank": 65,
       "speedRank": 12,
       "sizeLabel": "Free",
-      "contextWindow": 327700,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "mercury-3:free",
-      "displayName": "Mercury 3 (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "mistral-small-3.2:free",
-      "displayName": "Mistral small 3.2 (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 128000,
+      "contextWindow": 262100,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -3610,7 +3466,7 @@
       "intelligenceRank": 65,
       "speedRank": 12,
       "sizeLabel": "Free",
-      "contextWindow": 262100,
+      "contextWindow": 128000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -3650,18 +3506,6 @@
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "qwen2.5-vl-7b-instruct-awq:free",
-      "displayName": "Qwen2.5 vl 7b instruct awq (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 32768,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": true
     },
     {
       "platform": "unorouter",
