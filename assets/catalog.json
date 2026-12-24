@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.23",
+  "version": "2026.12.24",
   "source": "https://github.com/kutasekkoziolkah/freellm-lan",
   "providers": [
     {
@@ -401,12 +401,24 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "nemotron-3-ultra-550b-a55b:free",
-      "displayName": "Nemotron 3 ultra 550b a55b (UnoRouter Free)",
+      "modelId": "gpt-6:free",
+      "displayName": "Gpt 6 (UnoRouter Free)",
       "intelligenceRank": 22,
       "speedRank": 14,
       "sizeLabel": "Free",
-      "contextWindow": 1000000,
+      "contextWindow": 28000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "qwen-sea-lion-v5-397b-a17b-plus-nvfp4:free",
+      "displayName": "Qwen sea lion v5 397b a17b plus nvfp4 (UnoRouter Free)",
+      "intelligenceRank": 22,
+      "speedRank": 14,
+      "sizeLabel": "Free",
+      "contextWindow": 262144,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -415,18 +427,6 @@
       "platform": "unorouter",
       "modelId": "qwen3.8-27b:free",
       "displayName": "Qwen3.8 27b (UnoRouter Free)",
-      "intelligenceRank": 22,
-      "speedRank": 14,
-      "sizeLabel": "Free",
-      "contextWindow": 262100,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "qwen3.8-flash-next:free",
-      "displayName": "Qwen3.8 flash next (UnoRouter Free)",
       "intelligenceRank": 22,
       "speedRank": 14,
       "sizeLabel": "Free",
@@ -641,6 +641,18 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "gemma-4-26b-a4b-it-chimerax:free",
+      "displayName": "Gemma 4 26b a4b it chimerax (UnoRouter Free)",
+      "intelligenceRank": 32,
+      "speedRank": 10,
+      "sizeLabel": "Free",
+      "contextWindow": 262100,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "gemma-4-26b-a4b-it-darksoul:free",
       "displayName": "Gemma 4 26b a4b it darksoul (UnoRouter Free)",
       "intelligenceRank": 32,
@@ -706,7 +718,7 @@
       "intelligenceRank": 32,
       "speedRank": 10,
       "sizeLabel": "Free",
-      "contextWindow": 131072,
+      "contextWindow": 18000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -1073,6 +1085,18 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "mimo-v2.6-flash:free",
+      "displayName": "Mimo v2.6 flash (UnoRouter Free)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Free",
+      "contextWindow": 1000000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "minicpm5-2b:free",
       "displayName": "Minicpm5 2b (UnoRouter Free)",
       "intelligenceRank": 42,
@@ -1126,7 +1150,7 @@
       "intelligenceRank": 42,
       "speedRank": 6,
       "sizeLabel": "Free",
-      "contextWindow": 128000,
+      "contextWindow": 262144,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -1151,18 +1175,6 @@
       "speedRank": 6,
       "sizeLabel": "Free",
       "contextWindow": 262100,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "tagflow-code-27b:free",
-      "displayName": "Tagflow code 27b (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 262144,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -3605,15 +3617,15 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "qwen2.5-vl-7b-instruct-awq:free",
-      "displayName": "Qwen2.5 vl 7b instruct awq (UnoRouter Free)",
+      "modelId": "qwen4-35b-a3b:free",
+      "displayName": "Qwen4 35b a3b (UnoRouter Free)",
       "intelligenceRank": 65,
       "speedRank": 12,
       "sizeLabel": "Free",
-      "contextWindow": 32768,
+      "contextWindow": 1000000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
-      "supportsVision": true
+      "supportsVision": false
     },
     {
       "platform": "unorouter",
