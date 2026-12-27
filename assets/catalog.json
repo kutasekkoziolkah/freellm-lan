@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.26",
+  "version": "2026.12.27",
   "source": "https://github.com/kutasekkoziolkah/freellm-lan",
   "providers": [
     {
@@ -331,18 +331,6 @@
       "platform": "unorouter",
       "modelId": "claude-haiku-5-5:free[1m]",
       "displayName": "Claude haiku 5 5[1m] (UnoRouter Free)",
-      "intelligenceRank": 22,
-      "speedRank": 14,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "deepseek-v4.1-flash-1214:free",
-      "displayName": "Deepseek v4.1 flash 1214 (UnoRouter Free)",
       "intelligenceRank": 22,
       "speedRank": 14,
       "sizeLabel": "Free",
@@ -725,18 +713,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "gemma-4-31b:free",
-      "displayName": "Gemma 4 31b (UnoRouter Free)",
-      "intelligenceRank": 32,
-      "speedRank": 10,
-      "sizeLabel": "Free",
-      "contextWindow": 18000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "gpt-oss-120b:free",
       "displayName": "Gpt oss 120b (UnoRouter Free)",
       "intelligenceRank": 32,
@@ -755,18 +731,6 @@
       "speedRank": 10,
       "sizeLabel": "Free",
       "contextWindow": 8192,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "llama-3.3-70b:free",
-      "displayName": "Llama 3.3 70b (UnoRouter Free)",
-      "intelligenceRank": 32,
-      "speedRank": 10,
-      "sizeLabel": "Free",
-      "contextWindow": 131100,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -1025,18 +989,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "glm-4.5-flash:free",
-      "displayName": "Glm 4.5 flash (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 131100,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "glm-4.7-flash:free",
       "displayName": "Glm 4.7 flash (UnoRouter Free)",
       "intelligenceRank": 42,
@@ -1073,36 +1025,12 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "manta-flash-1.0:free",
-      "displayName": "Manta flash 1.0 (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 16384,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "manta-mini-1.0:free",
       "displayName": "Manta mini 1.0 (UnoRouter Free)",
       "intelligenceRank": 42,
       "speedRank": 6,
       "sizeLabel": "Free",
       "contextWindow": 8192,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "mimo-v2.6-flash:free",
-      "displayName": "Mimo v2.6 flash (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -3389,6 +3317,18 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "aura-1:free",
+      "displayName": "Aura 1 (UnoRouter Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 128000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "cohere-command-a:free",
       "displayName": "Cohere command a (UnoRouter Free)",
       "intelligenceRank": 65,
@@ -3403,18 +3343,6 @@
       "platform": "unorouter",
       "modelId": "flint-v1.1:free",
       "displayName": "Flint v1.1 (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 262144,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "gemma-4-12b:free",
-      "displayName": "Gemma 4 12b (UnoRouter Free)",
       "intelligenceRank": 65,
       "speedRank": 12,
       "sizeLabel": "Free",
@@ -3545,18 +3473,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "mistral-small-3.2:free",
-      "displayName": "Mistral small 3.2 (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 128000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "mistral-small-4-119b-2603:free",
       "displayName": "Mistral small 4 119b 2603 (UnoRouter Free)",
       "intelligenceRank": 65,
@@ -3571,6 +3487,18 @@
       "platform": "unorouter",
       "modelId": "mistral-small:free",
       "displayName": "Mistral small (UnoRouter Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 128000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "nova-3:free",
+      "displayName": "Nova 3 (UnoRouter Free)",
       "intelligenceRank": 65,
       "speedRank": 12,
       "sizeLabel": "Free",
@@ -3763,6 +3691,18 @@
       "platform": "xkiro",
       "modelId": "reflection/beam-contributor:free",
       "displayName": "Beam contributor (xKiro Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 1048576,
+      "quotaLabel": "xKiro free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "xkiro",
+      "modelId": "stealth/crux-alpha:free",
+      "displayName": "Crux alpha (xKiro Free)",
       "intelligenceRank": 65,
       "speedRank": 12,
       "sizeLabel": "Free",
