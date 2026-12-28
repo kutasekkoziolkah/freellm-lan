@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.27",
+  "version": "2026.12.28",
   "source": "https://github.com/kutasekkoziolkah/freellm-lan",
   "providers": [
     {
@@ -424,14 +424,50 @@
       "supportsVision": false
     },
     {
-      "platform": "unorouter",
-      "modelId": "qwen3.8-flash-next:free",
-      "displayName": "Qwen3.8 flash next (UnoRouter Free)",
+      "platform": "xkiro",
+      "modelId": "openai/gpt-5.6-luna:free",
+      "displayName": "Gpt 5.6 luna (xKiro Free)",
       "intelligenceRank": 22,
       "speedRank": 14,
       "sizeLabel": "Free",
-      "contextWindow": 262100,
-      "quotaLabel": "UnoRouter free tier",
+      "contextWindow": 1000000,
+      "quotaLabel": "xKiro free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "xkiro",
+      "modelId": "openai/gpt-5.6-terra:free",
+      "displayName": "Gpt 5.6 terra (xKiro Free)",
+      "intelligenceRank": 22,
+      "speedRank": 14,
+      "sizeLabel": "Free",
+      "contextWindow": 1000000,
+      "quotaLabel": "xKiro free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "xkiro",
+      "modelId": "openai/gpt-6-luna:free",
+      "displayName": "Gpt 6 luna (xKiro Free)",
+      "intelligenceRank": 22,
+      "speedRank": 14,
+      "sizeLabel": "Free",
+      "contextWindow": 1050000,
+      "quotaLabel": "xKiro free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "xkiro",
+      "modelId": "openai/gpt-6.1-terra:free",
+      "displayName": "Gpt 6.1 terra (xKiro Free)",
+      "intelligenceRank": 22,
+      "speedRank": 14,
+      "sizeLabel": "Free",
+      "contextWindow": 1050000,
+      "quotaLabel": "xKiro free tier",
       "supportsTools": true,
       "supportsVision": false
     },
@@ -713,6 +749,18 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "gemma-4-31b:free",
+      "displayName": "Gemma 4 31b (UnoRouter Free)",
+      "intelligenceRank": 32,
+      "speedRank": 10,
+      "sizeLabel": "Free",
+      "contextWindow": 18000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "gpt-oss-120b:free",
       "displayName": "Gpt oss 120b (UnoRouter Free)",
       "intelligenceRank": 32,
@@ -731,6 +779,18 @@
       "speedRank": 10,
       "sizeLabel": "Free",
       "contextWindow": 8192,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "llama-3.3-70b:free",
+      "displayName": "Llama 3.3 70b (UnoRouter Free)",
+      "intelligenceRank": 32,
+      "speedRank": 10,
+      "sizeLabel": "Free",
+      "contextWindow": 131100,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -989,6 +1049,18 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "glm-4.5-flash:free",
+      "displayName": "Glm 4.5 flash (UnoRouter Free)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Free",
+      "contextWindow": 131100,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "glm-4.7-flash:free",
       "displayName": "Glm 4.7 flash (UnoRouter Free)",
       "intelligenceRank": 42,
@@ -1025,12 +1097,36 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "manta-flash-1.0:free",
+      "displayName": "Manta flash 1.0 (UnoRouter Free)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Free",
+      "contextWindow": 16384,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "manta-mini-1.0:free",
       "displayName": "Manta mini 1.0 (UnoRouter Free)",
       "intelligenceRank": 42,
       "speedRank": 6,
       "sizeLabel": "Free",
       "contextWindow": 8192,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "mimo-v2.6-flash:free",
+      "displayName": "Mimo v2.6 flash (UnoRouter Free)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Free",
+      "contextWindow": 1000000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -1058,6 +1154,18 @@
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": true
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "phonellm-mini-alpha-2:free",
+      "displayName": "Phonellm mini alpha 2 (UnoRouter Free)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Free",
+      "contextWindow": 262140,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
     },
     {
       "platform": "unorouter",
@@ -3341,8 +3449,32 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "command-a-plus-05-2026:free",
+      "displayName": "Command a plus 05 2026 (UnoRouter Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 128000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "flint-v1.1:free",
       "displayName": "Flint v1.1 (UnoRouter Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 262144,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "gemma-4-12b:free",
+      "displayName": "Gemma 4 12b (UnoRouter Free)",
       "intelligenceRank": 65,
       "speedRank": 12,
       "sizeLabel": "Free",
@@ -3473,6 +3605,30 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "llama-4-scout:free",
+      "displayName": "Llama 4 scout (UnoRouter Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 131100,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "mistral-small-3.2:free",
+      "displayName": "Mistral small 3.2 (UnoRouter Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 128000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "mistral-small-4-119b-2603:free",
       "displayName": "Mistral small 4 119b 2603 (UnoRouter Free)",
       "intelligenceRank": 65,
@@ -3491,6 +3647,18 @@
       "speedRank": 12,
       "sizeLabel": "Free",
       "contextWindow": 128000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "mn-violet-lotus-12b:free",
+      "displayName": "Mn violet lotus 12b (UnoRouter Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 131072,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -3527,30 +3695,6 @@
       "speedRank": 12,
       "sizeLabel": "Free",
       "contextWindow": 262144,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "qwen2.5-vl-7b-instruct-awq:free",
-      "displayName": "Qwen2.5 vl 7b instruct awq (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 32768,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": true
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "qwen4-35b-a3b:free",
-      "displayName": "Qwen4 35b a3b (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -5824,6 +5968,18 @@
       "supportsVision": false
     },
     {
+      "platform": "blaze",
+      "modelId": "free/gpt-oss-20b",
+      "displayName": "gpt-oss-20b (BlazeAPI)",
+      "intelligenceRank": 300,
+      "speedRank": 300,
+      "sizeLabel": "",
+      "contextWindow": 131072,
+      "quotaLabel": "",
+      "supportsTools": false,
+      "supportsVision": false
+    },
+    {
       "platform": "blockrun",
       "modelId": "nvidia/minimax-m3.1-flash",
       "displayName": "nvidia/minimax-m3.1-flash (BlockRun)",
@@ -5843,6 +5999,18 @@
       "speedRank": 300,
       "sizeLabel": "",
       "contextWindow": 0,
+      "quotaLabel": "",
+      "supportsTools": false,
+      "supportsVision": false
+    },
+    {
+      "platform": "electronhub",
+      "modelId": "gpt-4o-mini-2024-07-18",
+      "displayName": "OpenAI: GPT-4o-mini (2024-07-18) (ElectronHub)",
+      "intelligenceRank": 300,
+      "speedRank": 300,
+      "sizeLabel": "",
+      "contextWindow": 128000,
       "quotaLabel": "",
       "supportsTools": false,
       "supportsVision": false
@@ -5879,6 +6047,18 @@
       "speedRank": 300,
       "sizeLabel": "",
       "contextWindow": 0,
+      "quotaLabel": "",
+      "supportsTools": false,
+      "supportsVision": false
+    },
+    {
+      "platform": "llmtr",
+      "modelId": "thinkingmachines/inkling-2-mini-free",
+      "displayName": "Inkling 2 Mini (Free) (LLMTR)",
+      "intelligenceRank": 300,
+      "speedRank": 300,
+      "sizeLabel": "",
+      "contextWindow": 65536,
       "quotaLabel": "",
       "supportsTools": false,
       "supportsVision": false
