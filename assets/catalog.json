@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28",
+  "version": "2026.12.29",
   "source": "https://github.com/kutasekkoziolkah/freellm-lan",
   "providers": [
     {
@@ -331,6 +331,30 @@
       "platform": "unorouter",
       "modelId": "claude-haiku-5-5:free[1m]",
       "displayName": "Claude haiku 5 5[1m] (UnoRouter Free)",
+      "intelligenceRank": 22,
+      "speedRank": 14,
+      "sizeLabel": "Free",
+      "contextWindow": 1000000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "deepseek-v4.1-flash-1214:free",
+      "displayName": "Deepseek v4.1 flash 1214 (UnoRouter Free)",
+      "intelligenceRank": 22,
+      "speedRank": 14,
+      "sizeLabel": "Free",
+      "contextWindow": 1000000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "deepseek-v4.1-flash:free",
+      "displayName": "Deepseek v4.1 flash (UnoRouter Free)",
       "intelligenceRank": 22,
       "speedRank": 14,
       "sizeLabel": "Free",
@@ -725,18 +749,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "gemma-4-26b-a4b-it-moonlight:free",
-      "displayName": "Gemma 4 26b a4b it moonlight (UnoRouter Free)",
-      "intelligenceRank": 32,
-      "speedRank": 10,
-      "sizeLabel": "Free",
-      "contextWindow": 262100,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "gemma-4-26b:free",
       "displayName": "Gemma 4 26b (UnoRouter Free)",
       "intelligenceRank": 32,
@@ -763,30 +775,6 @@
       "platform": "unorouter",
       "modelId": "gpt-oss-120b:free",
       "displayName": "Gpt oss 120b (UnoRouter Free)",
-      "intelligenceRank": 32,
-      "speedRank": 10,
-      "sizeLabel": "Free",
-      "contextWindow": 131100,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "l3-70b-euryale-v2.1:free",
-      "displayName": "L3 70b euryale v2.1 (UnoRouter Free)",
-      "intelligenceRank": 32,
-      "speedRank": 10,
-      "sizeLabel": "Free",
-      "contextWindow": 8192,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "llama-3.3-70b:free",
-      "displayName": "Llama 3.3 70b (UnoRouter Free)",
       "intelligenceRank": 32,
       "speedRank": 10,
       "sizeLabel": "Free",
@@ -1049,6 +1037,30 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "deepseek-flash:free",
+      "displayName": "Deepseek flash (UnoRouter Free)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Free",
+      "contextWindow": 1000000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "gemma-sea-lion-v4-27b:free",
+      "displayName": "Gemma sea lion v4 27b (UnoRouter Free)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Free",
+      "contextWindow": 131072,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "glm-4.5-flash:free",
       "displayName": "Glm 4.5 flash (UnoRouter Free)",
       "intelligenceRank": 42,
@@ -1079,6 +1091,18 @@
       "speedRank": 6,
       "sizeLabel": "Free",
       "contextWindow": 1000000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "gpt-4o-mini:free",
+      "displayName": "Gpt 4o mini (UnoRouter Free)",
+      "intelligenceRank": 42,
+      "speedRank": 6,
+      "sizeLabel": "Free",
+      "contextWindow": 128000,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -1121,18 +1145,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "mimo-v2.6-flash:free",
-      "displayName": "Mimo v2.6 flash (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 1000000,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "minicpm5-2b:free",
       "displayName": "Minicpm5 2b (UnoRouter Free)",
       "intelligenceRank": 42,
@@ -1154,18 +1166,6 @@
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": true
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "phonellm-mini-alpha-2:free",
-      "displayName": "Phonellm mini alpha 2 (UnoRouter Free)",
-      "intelligenceRank": 42,
-      "speedRank": 6,
-      "sizeLabel": "Free",
-      "contextWindow": 262140,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
     },
     {
       "platform": "unorouter",
@@ -3497,6 +3497,18 @@
     },
     {
       "platform": "unorouter",
+      "modelId": "gpt-4o:free",
+      "displayName": "Gpt 4o (UnoRouter Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 128000,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
       "modelId": "granite-4.0-micro:free",
       "displayName": "Granite 4.0 micro (UnoRouter Free)",
       "intelligenceRank": 65,
@@ -3563,18 +3575,6 @@
       "speedRank": 12,
       "sizeLabel": "Free",
       "contextWindow": 524288,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
-      "modelId": "l3-8b-stheno-v3.2:free",
-      "displayName": "L3 8b stheno v3.2 (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 8192,
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
@@ -3653,18 +3653,6 @@
     },
     {
       "platform": "unorouter",
-      "modelId": "mn-violet-lotus-12b:free",
-      "displayName": "Mn violet lotus 12b (UnoRouter Free)",
-      "intelligenceRank": 65,
-      "speedRank": 12,
-      "sizeLabel": "Free",
-      "contextWindow": 131072,
-      "quotaLabel": "UnoRouter free tier",
-      "supportsTools": true,
-      "supportsVision": false
-    },
-    {
-      "platform": "unorouter",
       "modelId": "nova-3:free",
       "displayName": "Nova 3 (UnoRouter Free)",
       "intelligenceRank": 65,
@@ -3698,6 +3686,18 @@
       "quotaLabel": "UnoRouter free tier",
       "supportsTools": true,
       "supportsVision": false
+    },
+    {
+      "platform": "unorouter",
+      "modelId": "qwen2.5-vl-7b-instruct-awq:free",
+      "displayName": "Qwen2.5 vl 7b instruct awq (UnoRouter Free)",
+      "intelligenceRank": 65,
+      "speedRank": 12,
+      "sizeLabel": "Free",
+      "contextWindow": 32768,
+      "quotaLabel": "UnoRouter free tier",
+      "supportsTools": true,
+      "supportsVision": true
     },
     {
       "platform": "unorouter",
@@ -5980,6 +5980,18 @@
       "supportsVision": false
     },
     {
+      "platform": "blaze",
+      "modelId": "free/kimi-k3.1-pro",
+      "displayName": "kimi-k3.1-pro (BlazeAPI)",
+      "intelligenceRank": 300,
+      "speedRank": 300,
+      "sizeLabel": "",
+      "contextWindow": 131072,
+      "quotaLabel": "",
+      "supportsTools": false,
+      "supportsVision": false
+    },
+    {
       "platform": "blockrun",
       "modelId": "nvidia/minimax-m3.1-flash",
       "displayName": "nvidia/minimax-m3.1-flash (BlockRun)",
@@ -5995,6 +6007,30 @@
       "platform": "blockrun",
       "modelId": "nvidia/nemotron-3-ultra-550b",
       "displayName": "nvidia/nemotron-3-ultra-550b (BlockRun)",
+      "intelligenceRank": 300,
+      "speedRank": 300,
+      "sizeLabel": "",
+      "contextWindow": 0,
+      "quotaLabel": "",
+      "supportsTools": false,
+      "supportsVision": false
+    },
+    {
+      "platform": "electronhub",
+      "modelId": "gpt-4.1-mini-2025-04-14",
+      "displayName": "gpt-4.1-mini-2025-04-14 (ElectronHub)",
+      "intelligenceRank": 300,
+      "speedRank": 300,
+      "sizeLabel": "",
+      "contextWindow": 0,
+      "quotaLabel": "",
+      "supportsTools": false,
+      "supportsVision": false
+    },
+    {
+      "platform": "electronhub",
+      "modelId": "gpt-4o-2024-11-20",
+      "displayName": "gpt-4o-2024-11-20 (ElectronHub)",
       "intelligenceRank": 300,
       "speedRank": 300,
       "sizeLabel": "",
